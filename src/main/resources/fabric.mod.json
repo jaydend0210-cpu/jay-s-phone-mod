@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "jayphone",
+  "version": "${version}",
+  "name": "Jay's Phone",
+  "description": "A phone with YouTube, TikTok and Google.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.jay.phone.JayPhone"],
+    "client": ["dev.jay.phone.client.JayPhoneClient"]
+  },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.4", "fabric-api": "*", "java": ">=21" },
+  "recommends": { "mcef-modern": "*" }
+}
